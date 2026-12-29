@@ -70,7 +70,7 @@
         <repository>
             <id>sonatype-central-portal</id>
             <name>Sonatype Central Portal</name>
-            <url>https://repo.maven.apache.org/maven2</url>
+            <url>https://central.sonatype.com</url>
         </repository>
         <snapshotRepository>
             <id>sonatype-central-portal</id>
